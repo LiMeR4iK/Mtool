@@ -179,3 +179,22 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Build and binaries
+build/
+dist/
+*.spec
+*.exe
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local plugin state
+instruments/timers_state.json
+
+# VS Code settings
+.vscode/
+
+# Local state of other plugins (if added later)
+instruments/*_state.json
