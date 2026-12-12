@@ -13,15 +13,23 @@ MTOOL runs silently in the system tray, listens for global hotkeys, and dynamica
 
 ## Built-in Instruments
 
+- **`color`** — Color format converter and palette utility (HEX / RGB / HSL).
+- **`conv`** — Unit and data conversion tool.
+- **`encode`** — Text encoding, decoding, and hashing utility (Base64, URL, etc.).
+- **`lorem`** — Placeholder text (Lorem Ipsum) generator.
+- **`mathEquations`** — Quick math expression evaluator and equation solver.
+- **`pass`** — Customizable secure password generator.
+- **`qr`** — QR code generator from text or URLs.
+- **`randomer`** — Random number, choice, and coin-flip generator.
 - **`sysinfo`** — Quick system hardware and resource overview.
+- **`timer`** — Persistent countdown timers and stopwatch manager.
 - **`worldtime`** — Multi-timezone clock lookup.
-- *(Add any other public plugins from `instruments/` here)*
 
 ## Installation & Running from Source
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/LiMeR4iK/MTOOL.git](https://github.com/LiMeR4iK/MTOOL.git)
+   git clone https://github.com/LiMeR4iK/MTOOL.git
    cd MTOOL
    ```
 
